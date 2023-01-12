@@ -1,0 +1,15 @@
+## Find & Sort
+
+The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (annotatedAssetId), full/partial Serial Number (serialNumber), or anything in the Notes (notes) fields. The search box queries across all of these fields simultaneously.
+
+There is a radio button selection for changing the preferred sorting method, and this will always default to Asset ID.
+
+If you want to show the entire database of devices, leave the search box empty and click the Search button. You may notice that the Asset ID, Serial #, and Device ID fields are hyperlinked for each individual device. Clicking these will lead to other pages or sites. More specifically:
+
+* Clicking the hyperlinked Asset ID will lead you to Asset ID > Device Info in your local CBOD installation
+* Clicking the hyperlinked Serial # will lead you to Serial Number > Device Info in your local CBOD installation
+* Clicking the hyperlinked Device ID will send you to the Google Admin Console > Devices > Chrome > Devices > (serialNumber)
+
+## Help
+
+The Help sub-menu contains basic help information and also links back to this wiki page.

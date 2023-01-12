@@ -1,4 +1,4 @@
-## Find & Sort
+## Find and Sort
 
 The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (annotatedAssetId), full/partial Serial Number (serialNumber), or anything in the Notes (notes) fields. The search box queries across all of these fields simultaneously.
 

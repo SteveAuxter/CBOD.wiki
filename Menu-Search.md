@@ -1,4 +1,4 @@
-`## Find & Sort`
+**Find & Sort**
 
 The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (annotatedAssetId), full/partial Serial Number (serialNumber), or anything in the Notes (notes) fields. The search box queries across all of these fields simultaneously.
 
@@ -12,6 +12,6 @@ If you want to show the entire database of devices, leave the search box empty a
 
 At times, if you need to edit or locate a specific device in the Google Admin Console, it is considerably faster to find the device in CBOD and then click the Device ID hyperlink.
 
-## Help
+**Help**
 
 The Help sub-menu contains basic help information and also links back to this wiki page.

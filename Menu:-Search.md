@@ -8,7 +8,9 @@ If you want to show the entire database of devices, leave the search box empty a
 
 * Clicking the hyperlinked Asset ID will lead you to Asset ID > Device Info in your local CBOD installation
 * Clicking the hyperlinked Serial # will lead you to Serial Number > Device Info in your local CBOD installation
-* Clicking the hyperlinked Device ID will send you to the Google Admin Console > Devices > Chrome > Devices > (serialNumber)
+* Clicking the hyperlinked Device ID will send you to Google Admin Console > Devices > Chrome > Devices > (serialNumber)
+
+At times, if you need to edit or locate a specific device in the Google Admin Console, it is considerably faster to find the device in CBOD and then click the Device ID hyperlink.
 
 ## Help
 

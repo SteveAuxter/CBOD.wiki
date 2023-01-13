@@ -12,4 +12,4 @@ Installation
 * [Windows Example](Windows-Example)
 
 About
-* [History and Purpose](History-and-Purpose)
+* [Background](Background)

@@ -16,4 +16,6 @@ At times, if you need to edit or locate a specific device in the Google Admin Co
 
 The Help sub-menu contains basic help information and also links back to this wiki page.
 
+**Screenshots**
+
 [[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-search-main-php-230112.png|alt=Search results]]

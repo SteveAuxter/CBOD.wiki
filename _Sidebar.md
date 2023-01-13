@@ -7,3 +7,9 @@ Menu Options
 * [Menu: Counts](Counts)
 * [Menu: DataTables](DataTables)
 * [Menu: Utilities](Utilities)
+
+Installation
+* [Windows Example](Windows-Example)
+
+About
+* [History and Purpose](History-and-Purpose)

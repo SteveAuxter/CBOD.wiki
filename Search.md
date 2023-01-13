@@ -1,6 +1,6 @@
 **Find & Sort**
 
-The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (annotatedAssetId), full/partial Serial Number (serialNumber), or anything in the Notes (notes) fields. The search box queries across all of these fields simultaneously.
+The Find & Sort option only searches the local database. It is intended to find your device(s) as fast as possible. Specifically, Find & Sort will return results based on full/partial Asset ID (GAM:annotatedAssetId), full/partial Serial Number (GAM:serialNumber), or anything in the Notes (GAM:notes) fields. The search box queries across all of these fields simultaneously.
 
 There is a radio button selection for changing the preferred sorting method, and this will always default to Asset ID.
 

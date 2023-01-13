@@ -17,3 +17,8 @@ Identify all possible Models (GAM:model) in the organization and display those t
 **Locations**
 
 Identify each unique Location (GAM:annotatedLocation) across all devices and displays tally of devices per Location. This is a custom field and not everyone utilizes Location.
+
+**Screenshots**
+
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-counts-osver-php-230113.png|OS Versions]]
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-counts-model-php-230113.png|Models]]

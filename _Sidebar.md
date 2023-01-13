@@ -13,3 +13,4 @@ Installation
 
 About
 * [Background](Background)
+* [Pronunciation](Pronunciation)

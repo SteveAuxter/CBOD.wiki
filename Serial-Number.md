@@ -15,3 +15,7 @@ The Remote Powerwash sub-menu uses Advanced GAM to issue the "powerwash" command
 **Help**
 
 The Help sub-menu contains basic help information and also links back to this wiki page.
+
+**Screenshots**
+
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-serial-main-php-230113.png|Serial Number results]]

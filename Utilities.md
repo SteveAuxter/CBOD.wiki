@@ -14,7 +14,7 @@ CREDIT https://gist.github.com/stavrossk/0f513ccbfe7882870ab1 for the code borro
 
 **Empty MySQL DB**
 
-This isn't an official step, but it could be considered "Step 1<sup>1</sup>/<sub>2</sub>" by some. During initial setup, you only need "Step 1" and "Step 2" (see above) as you're starting with a new installation and fresh data. However, if you need to update your COLLECTION.CSV and re-import any changes into the MySQL database, you will need to empty the database first _before_ doing so. If you attempt to execute "Step 2" when the database already exists, it will inform you and not run the import.
+This isn't an official step, but it could be considered "Step 1<sup>1</sup>/<sub>2</sub>" by some. During initial setup, you only need "Step 1" and "Step 2" (see above) as you're starting with a new installation and fresh data. However, if you need to update your COLLECTION.CSV and re-import any changes into the MySQL database, you will need to empty the database _first_ before doing so. If you attempt to execute "Step 2" when the database already exists, it will inform you and not run the import.
 
 This step is also ridiculously fast.
 

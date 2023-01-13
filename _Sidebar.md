@@ -1,6 +1,8 @@
 * [Home](home)
 
 Menu Options
-* [Menu: Search](Menu-Search)
-* [Menu: Asset ID](Menu-Asset-ID)
-* [Menu: Serial Number](Menu-Serial-Number)
+* [Menu: Search](Search)
+* [Menu: Asset ID](Asset-ID)
+* [Menu: Serial Number](Serial-Number)
+* [Menu: DataTables](DataTables)
+* [Mneu: Utilities](Utilities)

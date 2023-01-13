@@ -13,3 +13,5 @@ The Clear Profiles sub-menu uses Advanced GAM to issue the "wipe_users" command 
 The Remote Powerwash sub-menu uses Advanced GAM to issue the "powerwash" command to a device based on the Asset ID provided. The utility will query the local database first and then proceed with the command, assuming it finds a match.
 
 **Help**
+
+The Help sub-menu contains basic help information and also links back to this wiki page.

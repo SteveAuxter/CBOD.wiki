@@ -6,4 +6,4 @@ Menu Options
 * [Menu: Serial Number](Serial-Number)
 * [Menu: Counts](Counts)
 * [Menu: DataTables](DataTables)
-* [Mneu: Utilities](Utilities)
+* [Menu: Utilities](Utilities)

@@ -23,7 +23,8 @@ Toggling column visibility has direct impact of these 5 export options. Whatever
 
 **Help**
 
-**Screenshot**
+**Screenshots**
 
-[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-datatables-main-php-230113.png|DataTables]]
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-datatables-main-php-230113_1.png|DataTables full listing]]
+[[https://github.com/SteveAuxter/CBODimages/blob/main/CBOD-datatables-main-php-230113_2.png|DataTables filtered results]]
 

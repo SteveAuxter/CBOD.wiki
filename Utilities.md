@@ -1,6 +1,6 @@
 **Status**
 
-This page is loosely called Status as it merely identifies whether or not you have a COLLECTION.CSV file and if your MySQL database is happy and healthy.
+This page is loosely called Status as it merely identifies whether or not you have a COLLECTION.CSV file and if your MySQL database is happy and healthy. This page will also display current Advanced GAM version and install path.
 
 **(1) GAM to CSV**
 

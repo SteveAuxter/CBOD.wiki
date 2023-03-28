@@ -12,6 +12,10 @@ The Clear Profiles sub-menu uses Advanced GAM to issue the "wipe_users" command 
 
 The Remote Powerwash sub-menu uses Advanced GAM to issue the "powerwash" command to a device based on the Asset ID provided. The utility will query the local database first and then proceed with the command, assuming it finds a match.
 
+**Disable/Enable**
+
+The Disable/Enable sub-menu uses Advanced GAM to issue the "disable" or "reenable" command to a device based on the Asset ID provided and if existing device status is ACTIVE or DISABLED, respectively. The utility will query the local database first and then proceed with the command, assuming it finds a match. This utility will also update the device status in the local database so that it matches the current Google device status.
+
 **Help**
 
 The Help sub-menu contains basic help information and also links back to this wiki page.

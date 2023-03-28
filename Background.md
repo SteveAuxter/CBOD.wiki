@@ -5,3 +5,5 @@ As our team has expanded and adjusted to having Chromebooks in the district, our
 Simply stated, this utility is intended to gather all relevant information about the Chromebooks in your organization and allow you to interact with that information efficiently. This is not a GUI frontend for Advanced GAM. This does not replace the Google Admin Console, either.
 
 Without a doubt, everything in this project starts with GAMADV-XTD3. It cannot be stressed enough that without the efforts behind GAMADV-XTD3, this project would not exist.
+
+Special thanks to all my colleagues and co-workers at the School District of the Chathams (www.chatham-nj.org) who have contributed to the advancement of this project.
